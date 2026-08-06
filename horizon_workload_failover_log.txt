@@ -1,0 +1,72 @@
+2026-08-06 15:18:29 Running workload with settings:
+2026-08-06 15:18:29   host=horizonjfap.bc5cc41d7408.eastus.horizondb.azure.com port=5432 user=REDACTED_USER dbname=horizon_failover
+2026-08-06 15:18:29   clients=4 duration=60s sslmode=require
+2026-08-06 15:18:29 worker 0 starting
+2026-08-06 15:18:29 worker 1 starting
+2026-08-06 15:18:29 worker 2 starting
+2026-08-06 15:18:29 worker 3 starting
+2026-08-06 15:18:30 worker 0 connected
+2026-08-06 15:18:30 worker 3 connected
+2026-08-06 15:18:30 worker 2 connected
+2026-08-06 15:18:30 worker 1 connected
+2026-08-06 15:18:39 progress tx=48 errors=0 avg_latency=0.677s
+2026-08-06 15:18:49 progress tx=110 errors=0 avg_latency=0.671s
+2026-08-06 15:18:59 progress tx=168 errors=0 avg_latency=0.671s
+2026-08-06 15:19:09 progress tx=231 errors=0 avg_latency=0.669s
+2026-08-06 15:19:19 progress tx=291 errors=0 avg_latency=0.668s
+2026-08-06 15:19:29 progress tx=350 errors=0 avg_latency=0.668s
+2026-08-06 15:19:29 Workload complete
+2026-08-06 15:19:29 transactions=354 errors=0
+2026-08-06 15:19:29 average tx latency=0.668s
+2026-08-06 15:25:17 Running workload with settings:
+2026-08-06 15:25:17   host=horizonjfap.bc5cc41d7408.eastus.horizondb.azure.com port=5432 user=REDACTED_USER dbname=horizon_failover
+2026-08-06 15:25:17   clients=4 duration=600s sslmode=require
+2026-08-06 15:25:17 worker 0 starting
+2026-08-06 15:25:17 worker 1 starting
+2026-08-06 15:25:17 worker 3 starting
+2026-08-06 15:25:18 worker 0 connected
+2026-08-06 15:25:18 worker 3 connected
+2026-08-06 15:25:18 worker 2 connected
+2026-08-06 15:25:18 worker 1 connected
+2026-08-06 15:25:27 progress tx=49 errors=0 avg_latency=0.676s
+2026-08-06 15:25:37 progress tx=112 errors=0 avg_latency=0.665s
+2026-08-06 15:25:47 progress tx=172 errors=0 avg_latency=0.663s
+2026-08-06 15:25:57 progress tx=231 errors=0 avg_latency=0.663s
+2026-08-06 15:26:07 progress tx=235 errors=0 avg_latency=0.663s
+2026-08-06 15:26:17 progress tx=235 errors=0 avg_latency=0.663s
+2026-08-06 15:26:27 progress tx=235 errors=0 avg_latency=0.663s
+2026-08-06 15:26:37 worker 0 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-06 15:26:37 worker 1 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-06 15:26:37 worker 3 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-06 15:26:37 worker 2 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-06 15:26:37 progress tx=235 errors=4 avg_latency=0.663s
+2026-08-06 15:26:38 worker 1 reconnected after 1 retries
+2026-08-06 15:26:38 worker 3 reconnected after 1 retries
+2026-08-06 15:26:38 worker 2 reconnected after 1 retries
+2026-08-06 15:26:38 worker 0 reconnected after 1 retries
+2026-08-06 15:26:47 progress tx=283 errors=4 avg_latency=0.670s
+2026-08-06 15:26:57 progress tx=344 errors=4 avg_latency=0.669s
+2026-08-06 15:27:07 progress tx=405 errors=4 avg_latency=0.668s
+2026-08-06 15:27:17 progress tx=465 errors=4 avg_latency=0.668s
+2026-08-06 15:27:27 progress tx=526 errors=4 avg_latency=0.667s
+2026-08-06 15:27:37 progress tx=586 errors=4 avg_latency=0.667s
+2026-08-06 15:27:47 progress tx=646 errors=4 avg_latency=0.666s
+2026-08-06 15:27:57 progress tx=706 errors=4 avg_latency=0.666s
+2026-08-06 15:28:07 progress tx=766 errors=4 avg_latency=0.666s
+2026-08-06 15:28:17 progress tx=826 errors=4 avg_latency=0.666s
+2026-08-06 15:28:27 progress tx=888 errors=4 avg_latency=0.666s
+2026-08-06 15:28:37 progress tx=948 errors=4 avg_latency=0.666s
+2026-08-06 15:28:47 progress tx=1009 errors=4 avg_latency=0.665s
+2026-08-06 15:28:57 progress tx=1069 errors=4 avg_latency=0.665s
+2026-08-06 15:29:07 progress tx=1131 errors=4 avg_latency=0.665s
+2026-08-06 15:29:17 progress tx=1190 errors=4 avg_latency=0.665s
+2026-08-06 15:29:27 progress tx=1251 errors=4 avg_latency=0.665s
+2026-08-06 15:29:38 progress tx=1311 errors=4 avg_latency=0.665s
+2026-08-06 15:29:47 Interrupted, waiting for workers to stop...
+2026-08-06 15:35:18 Workload complete
+2026-08-06 15:35:18 transactions=3360 errors=4
+2026-08-06 15:35:18 average tx latency=0.664s

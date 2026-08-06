@@ -1,0 +1,599 @@
+﻿2026-08-05 13:47:26 Starting 10-minute workload
+2026-08-05 13:47:26 Running workload with settings:
+2026-08-05 13:47:26   host=flex.postgres.database.azure.com port=5432 user=REDACTED_USER dbname=test_failover
+2026-08-05 13:47:26   clients=4 duration=600s sslmode=require
+2026-08-05 13:47:36 progress tx=43 errors=0 avg_latency=0.219s
+2026-08-05 13:47:46 progress tx=87 errors=0 avg_latency=0.222s
+2026-08-05 13:47:56 progress tx=131 errors=0 avg_latency=0.224s
+2026-08-05 13:48:06 progress tx=178 errors=0 avg_latency=0.221s
+2026-08-05 13:48:16 progress tx=223 errors=0 avg_latency=0.221s
+2026-08-05 13:48:26 progress tx=267 errors=0 avg_latency=0.222s
+2026-08-05 13:48:36 progress tx=314 errors=0 avg_latency=0.221s
+2026-08-05 13:48:46 progress tx=358 errors=0 avg_latency=0.222s
+2026-08-05 13:48:56 progress tx=402 errors=0 avg_latency=0.222s
+2026-08-05 13:49:06 progress tx=449 errors=0 avg_latency=0.222s
+2026-08-05 13:49:16 progress tx=490 errors=0 avg_latency=0.223s
+2026-08-05 13:49:26 progress tx=535 errors=0 avg_latency=0.223s
+2026-08-05 13:49:36 progress tx=582 errors=0 avg_latency=0.222s
+2026-08-05 13:49:46 progress tx=627 errors=0 avg_latency=0.223s
+2026-08-05 13:49:56 progress tx=672 errors=0 avg_latency=0.222s
+2026-08-05 13:50:06 progress tx=719 errors=0 avg_latency=0.222s
+2026-08-05 13:50:16 progress tx=763 errors=0 avg_latency=0.222s
+2026-08-05 13:50:26 progress tx=809 errors=0 avg_latency=0.222s
+2026-08-05 13:50:36 progress tx=855 errors=0 avg_latency=0.222s
+2026-08-05 13:50:46 progress tx=900 errors=0 avg_latency=0.222s
+2026-08-05 13:50:56 progress tx=946 errors=0 avg_latency=0.221s
+2026-08-05 13:51:06 progress tx=992 errors=0 avg_latency=0.221s
+2026-08-05 13:51:16 progress tx=1037 errors=0 avg_latency=0.221s
+2026-08-05 13:51:26 progress tx=1082 errors=0 avg_latency=0.221s
+2026-08-05 13:51:36 progress tx=1129 errors=0 avg_latency=0.221s
+2026-08-05 13:51:46 progress tx=1174 errors=0 avg_latency=0.221s
+2026-08-05 13:51:56 progress tx=1218 errors=0 avg_latency=0.221s
+2026-08-05 13:52:06 progress tx=1264 errors=0 avg_latency=0.221s
+2026-08-05 13:52:16 progress tx=1309 errors=0 avg_latency=0.221s
+2026-08-05 13:52:26 progress tx=1355 errors=0 avg_latency=0.221s
+2026-08-05 13:52:37 progress tx=1402 errors=0 avg_latency=0.221s
+2026-08-05 13:52:47 progress tx=1447 errors=0 avg_latency=0.221s
+2026-08-05 13:52:57 progress tx=1493 errors=0 avg_latency=0.221s
+2026-08-05 13:53:07 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:53:14 FAILOVER TRIGGERED
+2026-08-05 13:53:17 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:53:27 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:53:37 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:53:47 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:53:57 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:54:07 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:54:17 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:54:27 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:54:37 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:54:47 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:54:57 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:55:07 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:55:17 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:55:27 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:55:37 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:55:47 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:55:57 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:56:07 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:56:17 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:56:27 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:56:37 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:56:47 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:56:57 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:57:07 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:57:17 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:57:27 progress tx=1508 errors=1 avg_latency=0.221s
+2026-08-05 13:57:27 Workload finished
+2026-08-05 13:59:35 Running workload with settings:
+2026-08-05 13:59:35   host=flex.postgres.database.azure.com port=5432 user=REDACTED_USER dbname=test_failover
+2026-08-05 13:59:35   clients=4 duration=1200s sslmode=require
+2026-08-05 13:59:45 progress tx=78 errors=0 avg_latency=0.240s
+2026-08-05 13:59:55 progress tx=169 errors=0 avg_latency=0.229s
+2026-08-05 14:00:05 progress tx=260 errors=0 avg_latency=0.225s
+2026-08-05 14:00:15 progress tx=350 errors=0 avg_latency=0.225s
+2026-08-05 14:00:25 progress tx=442 errors=0 avg_latency=0.223s
+2026-08-05 14:00:35 progress tx=532 errors=0 avg_latency=0.223s
+2026-08-05 14:00:45 progress tx=621 errors=0 avg_latency=0.223s
+2026-08-05 14:00:55 progress tx=712 errors=0 avg_latency=0.223s
+2026-08-05 14:01:05 progress tx=805 errors=0 avg_latency=0.222s
+2026-08-05 14:01:13 FAILOVER TRIGGERED
+2026-08-05 14:01:15 progress tx=894 errors=0 avg_latency=0.222s
+2026-08-05 14:01:22 worker 1 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-05 14:01:22 worker 3 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-05 14:01:25 worker 3 reconnect attempt 1 failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:01:25 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:01:25 worker 1 reconnect attempt 1 failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:01:31 worker 3 reconnect attempt 2 failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:01:31 worker 1 reconnect attempt 2 failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:01:34 worker 1 reconnect attempt 3 failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:01:35 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:01:35 worker 1 giving up after 3 retries
+2026-08-05 14:01:37 worker 3 reconnect attempt 3 failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:01:38 worker 3 giving up after 3 retries
+2026-08-05 14:01:45 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:01:55 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:02:05 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:02:15 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:02:25 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:02:35 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:02:45 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:02:55 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:03:05 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:03:15 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:03:25 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:03:35 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:03:45 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:03:55 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:04:05 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:04:15 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:04:25 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:04:35 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:04:45 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:04:55 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:05:05 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:05:15 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:05:25 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:05:35 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:05:45 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:05:55 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:06:05 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:06:15 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:06:25 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:06:35 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:06:45 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:06:55 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:07:05 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:07:15 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:07:25 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:07:35 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:07:45 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:07:55 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:08:05 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:08:15 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:08:25 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:08:35 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:08:45 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:08:55 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:09:05 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:09:15 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:09:25 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:09:35 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:09:45 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:09:55 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:10:05 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:10:15 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:10:25 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:10:35 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:10:45 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:10:55 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:11:06 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:11:16 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:11:26 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:11:36 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:11:46 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:11:56 progress tx=964 errors=2 avg_latency=0.222s
+2026-08-05 14:12:04 Interrupted, waiting for workers to stop...
+2026-08-05 14:13:12 Running workload with settings:
+2026-08-05 14:13:12   host=flex.postgres.database.azure.com port=5432 user=REDACTED_USER@flex dbname=test_failover
+2026-08-05 14:13:12   clients=4 duration=720s sslmode=require
+2026-08-05 14:13:22 progress tx=0 errors=0 avg_latency=0.000s
+2026-08-05 14:13:32 progress tx=0 errors=0 avg_latency=0.000s
+2026-08-05 14:13:42 progress tx=0 errors=0 avg_latency=0.000s
+2026-08-05 14:13:52 progress tx=0 errors=0 avg_latency=0.000s
+2026-08-05 14:14:02 progress tx=0 errors=0 avg_latency=0.000s
+2026-08-05 14:14:12 progress tx=0 errors=0 avg_latency=0.000s
+2026-08-05 14:14:22 progress tx=0 errors=0 avg_latency=0.000s
+2026-08-05 14:14:32 progress tx=0 errors=0 avg_latency=0.000s
+2026-08-05 14:14:42 progress tx=0 errors=0 avg_latency=0.000s
+2026-08-05 14:14:52 progress tx=0 errors=0 avg_latency=0.000s
+2026-08-05 14:15:02 progress tx=0 errors=0 avg_latency=0.000s
+2026-08-05 14:15:12 progress tx=0 errors=0 avg_latency=0.000s
+2026-08-05 14:15:12 Interrupted, waiting for workers to stop...
+2026-08-05 14:15:34 Running workload with settings:
+2026-08-05 14:15:34   host=flex.postgres.database.azure.com port=5432 user=REDACTED_USER@flex dbname=test_failover
+2026-08-05 14:15:34   clients=4 duration=720s sslmode=require
+2026-08-05 14:15:34 worker 0 starting
+2026-08-05 14:15:34 worker 1 starting
+2026-08-05 14:15:34 worker 2 starting
+2026-08-05 14:15:34 worker 3 starting
+2026-08-05 14:15:37 worker 1 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:15:37 worker 2 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:15:37 worker 0 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:15:39 worker 3 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:15:40 worker 2 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:15:40 worker 0 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:15:43 worker 1 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:15:43 worker 0 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:15:44 progress tx=0 errors=0 avg_latency=0.000s
+2026-08-05 14:15:45 worker 3 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:15:46 worker 2 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:15:47 worker 0 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:15:49 worker 3 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:15:49 worker 1 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:15:50 worker 2 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:15:52 worker 3 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:15:53 worker 0 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:15:54 progress tx=0 errors=0 avg_latency=0.000s
+2026-08-05 14:15:55 worker 1 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:15:56 worker 3 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:15:56 worker 2 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:15:58 worker 1 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:15:59 worker 0 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:15:59 worker 2 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:15:59 Interrupted, waiting for workers to stop...
+2026-08-05 14:16:02 worker 3 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:16:02 worker 2 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:16:04 worker 1 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:16:05 worker 3 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:16:05 worker 0 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:16:06 worker 2 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:16:08 worker 1 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:16:09 worker 2 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:16:11 worker 3 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:16:11 worker 0 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:16:14 worker 1 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:16:15 worker 2 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:16:17 worker 3 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:16:17 worker 0 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:16:18 worker 1 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:16:21 worker 3 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:16:21 worker 1 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:16:21 worker 2 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:16:23 worker 0 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:16:24 worker 3 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:16:25 worker 2 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:16:27 worker 1 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:16:29 worker 0 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:16:30 worker 3 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:16:31 worker 2 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:16:33 worker 1 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:16:33 worker 3 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:16:36 worker 0 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:16:37 worker 3 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:16:37 worker 2 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:16:39 worker 0 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:16:39 worker 1 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:16:40 worker 3 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:16:40 worker 2 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:16:44 worker 3 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:16:44 worker 2 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:16:45 worker 0 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:16:45 worker 1 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:16:47 worker 3 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:16:49 worker 1 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:16:50 worker 2 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:16:51 worker 0 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:16:52 worker 1 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:16:53 worker 3 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:16:55 worker 0 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:16:56 worker 2 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:16:57 worker 3 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:16:58 worker 1 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:16:59 worker 2 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:17:01 worker 0 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:17:03 worker 3 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:17:04 worker 1 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:17:06 worker 2 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:17:07 worker 0 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:17:08 worker 1 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:17:09 worker 3 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:17:11 worker 1 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:17:12 worker 2 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:17:13 worker 0 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:17:15 worker 1 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:17:15 worker 3 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:17:15 worker 2 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:17:18 worker 1 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:17:19 worker 2 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: FATAL:  password authentication failed for user "REDACTED_USER@flex"
+
+2026-08-05 14:17:19 worker 0 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:23:34 Running workload with settings:
+2026-08-05 14:23:34   host=flex.postgres.database.azure.com port=5432 user=REDACTED_USER dbname=test_failover
+2026-08-05 14:23:34   clients=4 duration=720s sslmode=require
+2026-08-05 14:23:34 worker 0 starting
+2026-08-05 14:23:34 worker 1 starting
+2026-08-05 14:23:34 worker 2 starting
+2026-08-05 14:23:34 worker 3 starting
+2026-08-05 14:23:35 worker 1 connected
+2026-08-05 14:23:35 worker 3 connected
+2026-08-05 14:23:35 worker 2 connected
+2026-08-05 14:23:39 worker 0 initial connect failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:23:41 worker 0 connected
+2026-08-05 14:23:44 progress tx=124 errors=0 avg_latency=0.251s
+2026-08-05 14:23:54 progress tx=297 errors=0 avg_latency=0.239s
+2026-08-05 14:24:04 progress tx=468 errors=0 avg_latency=0.238s
+2026-08-05 14:24:14 progress tx=644 errors=0 avg_latency=0.235s
+2026-08-05 14:24:24 progress tx=818 errors=0 avg_latency=0.234s
+2026-08-05 14:24:34 progress tx=1001 errors=0 avg_latency=0.231s
+2026-08-05 14:24:44 progress tx=1181 errors=0 avg_latency=0.230s
+2026-08-05 14:24:54 progress tx=1355 errors=0 avg_latency=0.230s
+2026-08-05 14:25:04 progress tx=1540 errors=0 avg_latency=0.228s
+2026-08-05 14:25:14 progress tx=1721 errors=0 avg_latency=0.227s
+2026-08-05 14:25:24 progress tx=1906 errors=0 avg_latency=0.226s
+2026-08-05 14:25:34 progress tx=2094 errors=0 avg_latency=0.225s
+2026-08-05 14:25:44 progress tx=2279 errors=0 avg_latency=0.224s
+2026-08-05 14:25:54 progress tx=2455 errors=0 avg_latency=0.225s
+2026-08-05 14:26:04 progress tx=2644 errors=0 avg_latency=0.224s
+2026-08-05 14:26:14 progress tx=2820 errors=0 avg_latency=0.224s
+2026-08-05 14:26:24 progress tx=3006 errors=0 avg_latency=0.224s
+2026-08-05 14:26:34 progress tx=3191 errors=0 avg_latency=0.223s
+2026-08-05 14:26:44 progress tx=3375 errors=0 avg_latency=0.223s
+2026-08-05 14:26:54 progress tx=3556 errors=0 avg_latency=0.223s
+2026-08-05 14:27:04 progress tx=3745 errors=0 avg_latency=0.222s
+2026-08-05 14:27:14 progress tx=3928 errors=0 avg_latency=0.222s
+2026-08-05 14:27:21 FAILOVER TRIGGERED
+2026-08-05 14:27:24 progress tx=4113 errors=0 avg_latency=0.222s
+2026-08-05 14:27:34 progress tx=4304 errors=0 avg_latency=0.221s
+2026-08-05 14:27:44 progress tx=4485 errors=0 avg_latency=0.221s
+2026-08-05 14:27:52 worker 0 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-05 14:27:52 worker 2 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-05 14:27:52 worker 3 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-05 14:27:52 worker 1 OperationalError: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:27:54 worker 0 reconnect attempt 1 failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:27:54 worker 2 reconnect attempt 1 failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:27:54 progress tx=4625 errors=4 avg_latency=0.221s
+2026-08-05 14:27:57 worker 1 reconnect attempt 1 failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:27:57 worker 3 reconnect attempt 1 failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:27:57 worker 2 reconnect attempt 2 failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:27:57 worker 0 reconnect attempt 2 failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:28:00 worker 0 reconnect attempt 3 failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:28:00 worker 2 reconnect attempt 3 failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:28:03 worker 1 reconnect attempt 2 failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:28:03 worker 3 reconnect attempt 2 failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:28:04 worker 0 reconnect attempt 4 failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:28:04 progress tx=4625 errors=4 avg_latency=0.221s
+2026-08-05 14:28:06 worker 2 reconnect attempt 4 failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:28:09 worker 3 reconnect attempt 3 failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:28:14 progress tx=4625 errors=4 avg_latency=0.221s
+2026-08-05 14:28:15 worker 3 reconnect attempt 4 failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:28:18 worker 0 reconnected after 5 retries
+2026-08-05 14:28:18 worker 2 reconnected after 5 retries
+2026-08-05 14:28:18 worker 1 reconnected after 3 retries
+2026-08-05 14:28:21 worker 3 reconnect attempt 5 failed: connection to server at "flex.postgres.database.azure.com" (20.43.21.23), port 5432 failed: server closed the connection unexpectedly
+	This probably means the server terminated abnormally
+	before or while processing the request.
+
+2026-08-05 14:28:23 worker 3 reconnected after 6 retries
+2026-08-05 14:28:24 progress tx=4716 errors=4 avg_latency=0.221s
+2026-08-05 14:28:34 progress tx=4897 errors=4 avg_latency=0.221s
+2026-08-05 14:28:44 progress tx=5067 errors=4 avg_latency=0.222s
+2026-08-05 14:28:54 progress tx=5246 errors=4 avg_latency=0.222s
+2026-08-05 14:29:04 progress tx=5429 errors=4 avg_latency=0.222s
+2026-08-05 14:29:14 progress tx=5607 errors=4 avg_latency=0.222s
+2026-08-05 14:29:24 progress tx=5786 errors=4 avg_latency=0.222s
+2026-08-05 14:29:34 progress tx=5976 errors=4 avg_latency=0.221s
+2026-08-05 14:29:44 progress tx=6154 errors=4 avg_latency=0.221s
+2026-08-05 14:29:54 progress tx=6337 errors=4 avg_latency=0.221s
+2026-08-05 14:30:04 progress tx=6527 errors=4 avg_latency=0.221s
+2026-08-05 14:30:14 progress tx=6702 errors=4 avg_latency=0.221s
+2026-08-05 14:30:21 Interrupted, waiting for workers to stop...
