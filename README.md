@@ -4,7 +4,7 @@ This repository documents and bundles the artifacts used to compare Azure Postgr
 
 Test Results (summary)
 - Flexible Server (Azure PostgreSQL Flexible Server): measured outage ~32 seconds during an active transactional workload.
-- HorizonDB: measured outage ~10 seconds and an observed recovery window of ~20 seconds in the same workload. See `flexdb_failover_summary.docx` for full logs and methodology.
+- HorizonDB: measured outage ~10 seconds in the same workload. See `flexdb_failover_summary.docx` for full logs and methodology.
 
 Contents
 - `flexdb_failover_summary.docx` — test results and short conclusion (updated after runs).
