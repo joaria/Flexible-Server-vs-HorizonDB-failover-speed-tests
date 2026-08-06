@@ -16,7 +16,7 @@ Prerequisites
 - Network access to two managed servers:
   - Azure PostgreSQL Flexible Server (example host: `flex.postgres.database.azure.com`)
   - HorizonDB instance (example host: `horizonjfap.bc5cc41d7408.eastus.horizondb.azure.com`)
-- A user account for tests (example username: `REDACTED_USER`) and a password. Adjust user/host values below to match your environment.
+- A user account for tests (example username: `<username>`) and a password. Adjust user/host values below to match your environment.
 
 Install Python requirements
 
@@ -37,13 +37,13 @@ Quick setup
 ```bash
 # Flexible server (replace HOST, USER, PASS as needed)
 psql -h flex.postgres.database.azure.com -U postgres -c "CREATE DATABASE test_failover;"
-psql -h flex.postgres.database.azure.com -U postgres -c "CREATE ROLE REDACTED_USER WITH LOGIN PASSWORD 'REDACTED_PASSWORD';"
-psql -h flex.postgres.database.azure.com -U postgres -d test_failover -c "GRANT ALL PRIVILEGES ON DATABASE test_failover TO REDACTED_USER;"
+psql -h flex.postgres.database.azure.com -U postgres -c "CREATE ROLE <username> WITH LOGIN PASSWORD '<Password>';"
+psql -h flex.postgres.database.azure.com -U postgres -d test_failover -c "GRANT ALL PRIVILEGES ON DATABASE test_failover TO <username>;"
 
 # HorizonDB (example)
 psql -h horizonjfap.bc5cc41d7408.eastus.horizondb.azure.com -U postgres -c "CREATE DATABASE horizon_failover;"
-psql -h horizonjfap.bc5cc41d7408.eastus.horizondb.azure.com -U postgres -c "CREATE ROLE REDACTED_USER WITH LOGIN PASSWORD 'REDACTED_PASSWORD';"
-psql -h horizonjfap.bc5cc41d7408.eastus.horizondb.azure.com -U postgres -d horizon_failover -c "GRANT ALL PRIVILEGES ON DATABASE horizon_failover TO REDACTED_USER;"
+psql -h horizonjfap.bc5cc41d7408.eastus.horizondb.azure.com -U postgres -c "CREATE ROLE <username> WITH LOGIN PASSWORD '<Password>';"
+psql -h horizonjfap.bc5cc41d7408.eastus.horizondb.azure.com -U postgres -d horizon_failover -c "GRANT ALL PRIVILEGES ON DATABASE horizon_failover TO <username>;"
 ```
 
 4. Apply schema and seed data
@@ -52,20 +52,20 @@ psql -h horizonjfap.bc5cc41d7408.eastus.horizondb.azure.com -U postgres -d horiz
 
 ```bash
 python apply_horizon_setup.py --host horizonjfap.bc5cc41d7408.eastus.horizondb.azure.com \
-  --port 5432 --user REDACTED_USER --password 'REDACTED_PASSWORD' --dbname horizon_failover
+  --port 5432 --user <username> --password '<Password>' --dbname horizon_failover
 ```
 
 - For Flexible Server, apply the same schema (adjust file if needed) to `test_failover`:
 
 ```bash
-psql -h flex.postgres.database.azure.com -U REDACTED_USER -d test_failover -f horizon_setup.sql
+psql -h flex.postgres.database.azure.com -U <username> -d test_failover -f horizon_setup.sql
 ```
 
 5. Verify data
 
 ```bash
-psql -h flex.postgres.database.azure.com -U REDACTED_USER -d test_failover -c "select count(*) from account_lookup;"
-psql -h horizonjfap.bc5cc41d7408.eastus.horizondb.azure.com -U REDACTED_USER -d horizon_failover -c "select count(*) from account_lookup;"
+psql -h flex.postgres.database.azure.com -U <username> -d test_failover -c "select count(*) from account_lookup;"
+psql -h horizonjfap.bc5cc41d7408.eastus.horizondb.azure.com -U <username> -d horizon_failover -c "select count(*) from account_lookup;"
 ```
 
 Running the transactional workload
@@ -74,13 +74,13 @@ Use the `run_workload.py` driver present in this workspace. Example commands use
 
 ```bash
 # Flexible server run (10 minutes)
-python run_workload.py --host flex.postgres.database.azure.com --port 5432 --user REDACTED_USER \
-  --password 'REDACTED_PASSWORD' --dbname test_failover --sslmode require --time 600 --clients 16 \
+python run_workload.py --host flex.postgres.database.azure.com --port 5432 --user <username> \
+  --password '<Password>' --dbname test_failover --sslmode require --time 600 --clients 16 \
   --progress 30 --log-file workload_failover_log.txt
 
 # HorizonDB run (10 minutes)
-python run_workload.py --host horizonjfap.bc5cc41d7408.eastus.horizondb.azure.com --port 5432 --user REDACTED_USER \
-  --password 'REDACTED_PASSWORD' --dbname horizon_failover --sslmode allow --time 600 --clients 16 \
+python run_workload.py --host horizonjfap.bc5cc41d7408.eastus.horizondb.azure.com --port 5432 --user <username> \
+  --password '<Password>' --dbname horizon_failover --sslmode allow --time 600 --clients 16 \
   --progress 30 --log-file horizon_workload_failover_log.txt
 ```
 

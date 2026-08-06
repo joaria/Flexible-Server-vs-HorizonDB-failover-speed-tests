@@ -1,5 +1,5 @@
 2026-08-06 15:18:29 Running workload with settings:
-2026-08-06 15:18:29   host=horizonjfap.bc5cc41d7408.eastus.horizondb.azure.com port=5432 user=REDACTED_USER dbname=horizon_failover
+2026-08-06 15:18:29   host=horizonjfap.bc5cc41d7408.eastus.horizondb.azure.com port=5432 user=<username> dbname=horizon_failover
 2026-08-06 15:18:29   clients=4 duration=60s sslmode=require
 2026-08-06 15:18:29 worker 0 starting
 2026-08-06 15:18:29 worker 1 starting
@@ -19,7 +19,7 @@
 2026-08-06 15:19:29 transactions=354 errors=0
 2026-08-06 15:19:29 average tx latency=0.668s
 2026-08-06 15:25:17 Running workload with settings:
-2026-08-06 15:25:17   host=horizonjfap.bc5cc41d7408.eastus.horizondb.azure.com port=5432 user=REDACTED_USER dbname=horizon_failover
+2026-08-06 15:25:17   host=horizonjfap.bc5cc41d7408.eastus.horizondb.azure.com port=5432 user=<username> dbname=horizon_failover
 2026-08-06 15:25:17   clients=4 duration=600s sslmode=require
 2026-08-06 15:25:17 worker 0 starting
 2026-08-06 15:25:17 worker 1 starting

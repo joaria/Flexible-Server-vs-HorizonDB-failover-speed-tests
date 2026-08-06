@@ -4,9 +4,9 @@ import psycopg2.errors
 HOST = 'flex.postgres.database.azure.com'
 PORT = 5432
 DBNAME = 'postgres'
-PASSWORD = 'REDACTED_PASSWORD'
+PASSWORD = '<Password>'
 
-users = ['REDACTED_USER@flex', 'REDACTED_USER', 'test_pgbench@flex', 'test_pgbench']
+users = ['<username>@flex', '<username>', 'test_pgbench@flex', 'test_pgbench']
 
 for user in users:
     print(f'--- Testing user={user!r} ---')

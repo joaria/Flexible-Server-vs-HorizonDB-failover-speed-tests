@@ -11,8 +11,8 @@ def get_external_ip():
 
 HOST = 'flex.postgres.database.azure.com'
 PORT = 5432
-USERS = ['REDACTED_USER', 'REDACTED_USER@flex']
-PASSWORD = 'REDACTED_PASSWORD'
+USERS = ['<username>', '<username>@flex']
+PASSWORD = '<Password>'
 DBS = ['test_failover', 'postgres']
 SSLMODES = ['require', 'verify-ca', 'verify-full', 'allow', 'prefer', 'disable']
 

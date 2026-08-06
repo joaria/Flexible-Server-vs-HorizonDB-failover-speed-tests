@@ -3,8 +3,8 @@ import sys
 
 HORIZON_HOST = 'horizonjfap.bc5cc41d7408.eastus.horizondb.azure.com'
 HORIZON_PORT = 5432
-HORIZON_USER = 'REDACTED_USER'
-HORIZON_PASSWORD = 'REDACTED_PASSWORD'
+HORIZON_USER = '<username>'
+HORIZON_PASSWORD = '<Password>'
 HORIZON_DB = 'horizon_failover'
 DDL_FILE = 'horizon_setup.sql'
 

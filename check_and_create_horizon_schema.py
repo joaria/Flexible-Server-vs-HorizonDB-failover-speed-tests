@@ -3,14 +3,14 @@ import sys
 
 FLEX_HOST = 'flex.postgres.database.azure.com'
 FLEX_PORT = 5432
-FLEX_USER = 'REDACTED_USER'
-FLEX_PASSWORD = 'REDACTED_PASSWORD'
+FLEX_USER = '<username>'
+FLEX_PASSWORD = '<Password>'
 FLEX_DB = 'test_failover'
 
 HORIZON_HOST = 'horizonjfap.bc5cc41d7408.eastus.horizondb.azure.com'
 HORIZON_PORT = 5432
-HORIZON_USER = 'REDACTED_USER'
-HORIZON_PASSWORD = 'REDACTED_PASSWORD'
+HORIZON_USER = '<username>'
+HORIZON_PASSWORD = '<Password>'
 HORIZON_DB = 'horizon_failover'
 
 DDL_FILE = 'horizon_setup.sql'

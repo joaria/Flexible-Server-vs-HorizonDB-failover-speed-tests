@@ -4,8 +4,8 @@ import sys
 def main():
     host = 'horizonjfap.bc5cc41d7408.eastus.horizondb.azure.com'
     port = 5432
-    user = 'REDACTED_USER'
-    password = 'REDACTED_PASSWORD'
+    user = '<username>'
+    password = '<Password>'
 
     try:
         conn = psycopg2.connect(

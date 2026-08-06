@@ -25,7 +25,7 @@ def parse_args():
     )
     parser.add_argument('--host', default=os.getenv('PGHOST', 'flex.postgres.database.azure.com'))
     parser.add_argument('--port', default=os.getenv('PGPORT', '5432'))
-    parser.add_argument('--user', default=os.getenv('PGUSER', 'REDACTED_USER'))
+    parser.add_argument('--user', default=os.getenv('PGUSER', '<username>'))
     parser.add_argument('--dbname', default=os.getenv('PGDATABASE', 'test_failover'))
     parser.add_argument('--password', default=os.getenv('PGPASSWORD'))
     parser.add_argument('--sslmode', default=os.getenv('PGSSLMODE', 'require'))

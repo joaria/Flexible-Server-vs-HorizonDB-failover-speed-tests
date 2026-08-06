@@ -30,7 +30,7 @@ summary.add_paragraph(
 )
 summary.add_heading('Observed Results', level=2)
 summary.add_paragraph(
-    'The workload was running successfully with user REDACTED_USER and no errors before failover. After failover, '
+    'The workload was running successfully with user <username> and no errors before failover. After failover, '
     'the log showed immediate connection loss and repeated reconnect failures. Recovery was observed when workers reconnected and progress resumed.'
 )
 summary.add_paragraph('Key timestamps from the log:')
