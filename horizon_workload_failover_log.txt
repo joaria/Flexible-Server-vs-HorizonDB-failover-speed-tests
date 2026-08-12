@@ -70,3 +70,329 @@
 2026-08-06 15:35:18 Workload complete
 2026-08-06 15:35:18 transactions=3360 errors=4
 2026-08-06 15:35:18 average tx latency=0.664s
+2026-08-12 10:21:45 Running workload with settings:
+2026-08-12 10:21:45   host=horizonjfap.bc5cc41d7408.eastus.horizondb.azure.com port=5432 user=josearper dbname=horizon_failover
+2026-08-12 10:21:45   clients=16 duration=300s sslmode=allow
+2026-08-12 10:21:45 worker 0 starting
+2026-08-12 10:21:45 worker 1 starting
+2026-08-12 10:21:45 worker 4 starting
+2026-08-12 10:21:45 worker 3 starting
+2026-08-12 10:21:45 worker 2 starting
+2026-08-12 10:21:45 worker 5 starting
+2026-08-12 10:21:45 worker 6 starting
+2026-08-12 10:21:45 worker 7 starting
+2026-08-12 10:21:45 worker 8 starting
+2026-08-12 10:21:45 worker 9 starting
+2026-08-12 10:21:45 worker 10 starting
+2026-08-12 10:21:45 worker 11 starting
+2026-08-12 10:21:45 worker 12 starting
+2026-08-12 10:21:45 worker 14 starting
+2026-08-12 10:21:45 worker 13 starting
+2026-08-12 10:21:45 worker 15 starting
+2026-08-12 10:21:46 worker 1 connected
+2026-08-12 10:21:46 worker 8 connected
+2026-08-12 10:21:46 worker 14 connected
+2026-08-12 10:21:46 worker 3 connected
+2026-08-12 10:21:46 worker 9 connected
+2026-08-12 10:21:46 worker 11 connected
+2026-08-12 10:21:46 worker 2 connected
+2026-08-12 10:21:46 worker 0 connected
+2026-08-12 10:21:46 worker 7 connected
+2026-08-12 10:21:46 worker 6 connected
+2026-08-12 10:21:46 worker 10 connected
+2026-08-12 10:21:46 worker 4 connected
+2026-08-12 10:21:46 worker 13 connected
+2026-08-12 10:21:46 worker 15 connected
+2026-08-12 10:21:46 worker 5 connected
+2026-08-12 10:21:46 worker 12 connected
+2026-08-12 10:21:48 progress tx=16 errors=0 avg_latency=0.843s
+2026-08-12 10:21:51 progress tx=84 errors=0 avg_latency=0.714s
+2026-08-12 10:21:54 progress tx=160 errors=0 avg_latency=0.698s
+2026-08-12 10:21:57 progress tx=225 errors=0 avg_latency=0.696s
+2026-08-12 10:22:00 progress tx=302 errors=0 avg_latency=0.691s
+2026-08-12 10:22:03 progress tx=370 errors=0 avg_latency=0.690s
+2026-08-12 10:22:06 progress tx=436 errors=0 avg_latency=0.690s
+2026-08-12 10:22:09 progress tx=511 errors=0 avg_latency=0.689s
+2026-08-12 10:22:12 progress tx=576 errors=0 avg_latency=0.696s
+2026-08-12 10:22:15 progress tx=643 errors=0 avg_latency=0.696s
+2026-08-12 10:22:18 progress tx=714 errors=0 avg_latency=0.694s
+2026-08-12 10:22:21 progress tx=785 errors=0 avg_latency=0.693s
+2026-08-12 10:22:24 progress tx=854 errors=0 avg_latency=0.692s
+2026-08-12 10:22:27 progress tx=925 errors=0 avg_latency=0.692s
+2026-08-12 10:22:30 progress tx=994 errors=0 avg_latency=0.692s
+2026-08-12 10:22:33 progress tx=1066 errors=0 avg_latency=0.691s
+2026-08-12 10:22:36 progress tx=1134 errors=0 avg_latency=0.690s
+2026-08-12 10:22:39 progress tx=1206 errors=0 avg_latency=0.689s
+2026-08-12 10:22:42 progress tx=1276 errors=0 avg_latency=0.690s
+2026-08-12 10:22:45 progress tx=1342 errors=0 avg_latency=0.690s
+2026-08-12 10:22:48 progress tx=1418 errors=0 avg_latency=0.689s
+2026-08-12 10:22:51 progress tx=1486 errors=0 avg_latency=0.689s
+2026-08-12 10:22:54 progress tx=1556 errors=0 avg_latency=0.689s
+2026-08-12 10:22:57 progress tx=1621 errors=0 avg_latency=0.691s
+2026-08-12 10:23:00 progress tx=1696 errors=0 avg_latency=0.690s
+2026-08-12 10:23:03 progress tx=1763 errors=0 avg_latency=0.689s
+2026-08-12 10:23:06 progress tx=1837 errors=0 avg_latency=0.689s
+2026-08-12 10:23:09 progress tx=1905 errors=0 avg_latency=0.689s
+2026-08-12 10:23:12 progress tx=1974 errors=0 avg_latency=0.689s
+2026-08-12 10:23:15 progress tx=2046 errors=0 avg_latency=0.689s
+2026-08-12 10:23:18 progress tx=2115 errors=0 avg_latency=0.688s
+2026-08-12 10:23:21 progress tx=2186 errors=0 avg_latency=0.688s
+2026-08-12 10:23:24 progress tx=2260 errors=0 avg_latency=0.688s
+2026-08-12 10:23:27 progress tx=2329 errors=0 avg_latency=0.688s
+2026-08-12 10:23:30 progress tx=2400 errors=0 avg_latency=0.687s
+2026-08-12 10:23:33 progress tx=2470 errors=0 avg_latency=0.687s
+2026-08-12 10:23:36 progress tx=2540 errors=0 avg_latency=0.687s
+2026-08-12 10:23:39 progress tx=2612 errors=0 avg_latency=0.687s
+2026-08-12 10:23:42 progress tx=2681 errors=0 avg_latency=0.687s
+2026-08-12 10:23:45 progress tx=2752 errors=0 avg_latency=0.687s
+2026-08-12 10:23:48 progress tx=2823 errors=0 avg_latency=0.687s
+2026-08-12 10:23:51 progress tx=2893 errors=0 avg_latency=0.686s
+2026-08-12 10:23:54 progress tx=2962 errors=0 avg_latency=0.687s
+2026-08-12 10:23:57 progress tx=3035 errors=0 avg_latency=0.687s
+2026-08-12 10:24:00 progress tx=3103 errors=0 avg_latency=0.686s
+2026-08-12 10:24:03 progress tx=3172 errors=0 avg_latency=0.687s
+2026-08-12 10:24:06 progress tx=3245 errors=0 avg_latency=0.687s
+2026-08-12 10:24:09 progress tx=3313 errors=0 avg_latency=0.686s
+2026-08-12 10:24:12 progress tx=3332 errors=0 avg_latency=0.686s
+2026-08-12 10:24:15 progress tx=3332 errors=0 avg_latency=0.686s
+2026-08-12 10:24:18 progress tx=3332 errors=0 avg_latency=0.686s
+2026-08-12 10:24:21 progress tx=3332 errors=0 avg_latency=0.686s
+2026-08-12 10:24:24 progress tx=3332 errors=0 avg_latency=0.686s
+2026-08-12 10:24:27 progress tx=3332 errors=0 avg_latency=0.686s
+2026-08-12 10:24:30 progress tx=3332 errors=0 avg_latency=0.686s
+2026-08-12 10:24:33 progress tx=3332 errors=0 avg_latency=0.686s
+2026-08-12 10:24:36 progress tx=3332 errors=0 avg_latency=0.686s
+2026-08-12 10:24:39 progress tx=3332 errors=0 avg_latency=0.686s
+2026-08-12 10:24:42 progress tx=3332 errors=0 avg_latency=0.686s
+2026-08-12 10:24:45 progress tx=3332 errors=0 avg_latency=0.686s
+2026-08-12 10:24:48 progress tx=3332 errors=0 avg_latency=0.686s
+2026-08-12 10:24:49 worker 3 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:24:49 worker 4 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:24:49 worker 9 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:24:49 worker 10 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:24:49 worker 8 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:24:49 worker 1 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:24:49 worker 2 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:24:49 worker 13 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:24:49 worker 0 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:24:49 worker 14 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:24:49 worker 11 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:24:49 worker 15 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:24:49 worker 5 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:24:49 worker 7 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:24:49 worker 12 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:24:51 progress tx=3332 errors=16 avg_latency=0.686s
+2026-08-12 10:24:52 worker 2 reconnected after 1 retries
+2026-08-12 10:24:52 worker 0 reconnected after 1 retries
+
+2026-08-12 10:24:52 worker 14 reconnected after 1 retries
+2026-08-12 10:24:52 worker 10 reconnected after 1 retries
+2026-08-12 10:24:52 worker 3 reconnected after 1 retries
+2026-08-12 10:24:52 worker 11 reconnected after 1 retries
+2026-08-12 10:24:52 worker 8 reconnected after 1 retries
+2026-08-12 10:24:52 worker 15 reconnected after 1 retries
+2026-08-12 10:24:52 worker 7 reconnected after 1 retries
+2026-08-12 10:24:52 worker 5 reconnected after 1 retries
+2026-08-12 10:24:52 worker 4 reconnected after 1 retries
+2026-08-12 10:24:52 worker 9 reconnected after 1 retries
+2026-08-12 10:24:52 worker 6 reconnected after 1 retries
+2026-08-12 10:24:52 worker 12 reconnected after 1 retries
+2026-08-12 10:24:52 worker 1 reconnected after 1 retries
+2026-08-12 10:24:54 progress tx=3348 errors=16 avg_latency=0.692s
+2026-08-12 10:24:57 progress tx=3404 errors=16 avg_latency=0.695s
+2026-08-12 10:25:00 progress tx=3472 errors=16 avg_latency=0.695s
+2026-08-12 10:25:03 progress tx=3542 errors=16 avg_latency=0.695s
+2026-08-12 10:25:06 progress tx=3610 errors=16 avg_latency=0.695s
+2026-08-12 10:25:09 progress tx=3679 errors=16 avg_latency=0.695s
+2026-08-12 10:25:12 Interrupted, waiting for workers to stop...
+2026-08-12 10:26:45 Workload complete
+2026-08-12 10:26:45 transactions=5920 errors=16
+2026-08-12 10:26:45 average tx latency=0.692s
+2026-08-12 10:30:27 Running workload with settings:
+2026-08-12 10:30:27   host=horizonjfap.bc5cc41d7408.eastus.horizondb.azure.com port=5432 user=josearper dbname=horizon_failover
+2026-08-12 10:30:27   clients=16 duration=300s sslmode=allow
+2026-08-12 10:30:27 worker 0 starting
+2026-08-12 10:30:27 worker 2 starting
+2026-08-12 10:30:27 worker 3 starting
+2026-08-12 10:30:27 worker 4 starting
+2026-08-12 10:30:27 worker 5 starting
+2026-08-12 10:30:27 worker 6 starting
+2026-08-12 10:30:27 worker 7 starting
+2026-08-12 10:30:27 worker 8 starting
+2026-08-12 10:30:27 worker 9 starting
+2026-08-12 10:30:27 worker 10 starting
+2026-08-12 10:30:27 worker 12 starting
+2026-08-12 10:30:27 worker 11 starting
+2026-08-12 10:30:27 worker 13 starting
+2026-08-12 10:30:27 worker 14 starting
+2026-08-12 10:30:27 worker 15 starting
+2026-08-12 10:30:28 worker 9 connected
+2026-08-12 10:30:28 worker 12 connected
+2026-08-12 10:30:28 worker 0 connected
+2026-08-12 10:30:28 worker 4 connected
+2026-08-12 10:30:28 worker 14 connected
+2026-08-12 10:30:28 worker 15 connected
+2026-08-12 10:30:28 worker 3 connected
+2026-08-12 10:30:28 worker 1 connected
+2026-08-12 10:30:28 worker 13 connected
+2026-08-12 10:30:28 worker 5 connected
+2026-08-12 10:30:28 worker 8 connected
+2026-08-12 10:30:28 worker 11 connected
+2026-08-12 10:30:28 worker 6 connected
+2026-08-12 10:30:28 worker 2 connected
+2026-08-12 10:30:28 worker 7 connected
+2026-08-12 10:30:28 worker 10 connected
+2026-08-12 10:30:30 progress tx=16 errors=0 avg_latency=0.973s
+2026-08-12 10:30:33 progress tx=80 errors=0 avg_latency=0.770s
+2026-08-12 10:30:36 progress tx=146 errors=0 avg_latency=0.745s
+2026-08-12 10:30:39 progress tx=219 errors=0 avg_latency=0.730s
+2026-08-12 10:30:42 progress tx=288 errors=0 avg_latency=0.722s
+2026-08-12 10:30:45 progress tx=355 errors=0 avg_latency=0.717s
+2026-08-12 10:30:48 progress tx=421 errors=0 avg_latency=0.716s
+2026-08-12 10:30:51 progress tx=489 errors=0 avg_latency=0.716s
+2026-08-12 10:30:54 progress tx=553 errors=0 avg_latency=0.719s
+2026-08-12 10:30:57 progress tx=622 errors=0 avg_latency=0.720s
+2026-08-12 10:31:00 progress tx=690 errors=0 avg_latency=0.721s
+2026-08-12 10:31:03 progress tx=755 errors=0 avg_latency=0.719s
+2026-08-12 10:31:06 progress tx=822 errors=0 avg_latency=0.718s
+2026-08-12 10:31:09 progress tx=894 errors=0 avg_latency=0.716s
+2026-08-12 10:31:12 progress tx=956 errors=0 avg_latency=0.719s
+2026-08-12 10:31:15 progress tx=1019 errors=0 avg_latency=0.720s
+2026-08-12 10:31:18 progress tx=1088 errors=0 avg_latency=0.720s
+2026-08-12 10:31:21 progress tx=1158 errors=0 avg_latency=0.719s
+2026-08-12 10:31:24 progress tx=1226 errors=0 avg_latency=0.718s
+2026-08-12 10:31:27 progress tx=1291 errors=0 avg_latency=0.718s
+2026-08-12 10:31:30 progress tx=1363 errors=0 avg_latency=0.717s
+2026-08-12 10:31:33 progress tx=1432 errors=0 avg_latency=0.716s
+2026-08-12 10:31:36 progress tx=1499 errors=0 avg_latency=0.715s
+2026-08-12 10:31:39 progress tx=1569 errors=0 avg_latency=0.714s
+2026-08-12 10:31:42 progress tx=1641 errors=0 avg_latency=0.713s
+2026-08-12 10:31:45 progress tx=1709 errors=0 avg_latency=0.712s
+2026-08-12 10:31:48 progress tx=1780 errors=0 avg_latency=0.711s
+2026-08-12 10:31:51 progress tx=1847 errors=0 avg_latency=0.711s
+2026-08-12 10:31:54 progress tx=1914 errors=0 avg_latency=0.711s
+2026-08-12 10:31:57 progress tx=1978 errors=0 avg_latency=0.712s
+2026-08-12 10:32:00 progress tx=2050 errors=0 avg_latency=0.711s
+2026-08-12 10:32:03 progress tx=2119 errors=0 avg_latency=0.711s
+2026-08-12 10:32:06 progress tx=2188 errors=0 avg_latency=0.711s
+2026-08-12 10:32:09 progress tx=2253 errors=0 avg_latency=0.711s
+2026-08-12 10:32:12 progress tx=2321 errors=0 avg_latency=0.711s
+2026-08-12 10:32:15 progress tx=2390 errors=0 avg_latency=0.710s
+2026-08-12 10:32:18 progress tx=2457 errors=0 avg_latency=0.710s
+2026-08-12 10:32:21 progress tx=2523 errors=0 avg_latency=0.711s
+2026-08-12 10:32:24 progress tx=2561 errors=0 avg_latency=0.711s
+2026-08-12 10:32:27 progress tx=2561 errors=0 avg_latency=0.711s
+2026-08-12 10:32:30 progress tx=2561 errors=0 avg_latency=0.711s
+2026-08-12 10:32:33 progress tx=2561 errors=0 avg_latency=0.711s
+2026-08-12 10:32:36 progress tx=2561 errors=0 avg_latency=0.711s
+2026-08-12 10:32:39 progress tx=2561 errors=0 avg_latency=0.711s
+2026-08-12 10:32:42 progress tx=2561 errors=0 avg_latency=0.711s
+2026-08-12 10:32:45 progress tx=2561 errors=0 avg_latency=0.711s
+2026-08-12 10:32:48 progress tx=2561 errors=0 avg_latency=0.711s
+2026-08-12 10:32:51 progress tx=2561 errors=0 avg_latency=0.711s
+2026-08-12 10:32:54 progress tx=2561 errors=0 avg_latency=0.711s
+2026-08-12 10:32:57 progress tx=2561 errors=0 avg_latency=0.711s
+2026-08-12 10:33:00 progress tx=2561 errors=0 avg_latency=0.711s
+2026-08-12 10:33:03 worker 1 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:33:03 worker 15 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:33:03 worker 11 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:33:03 worker 4 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:33:03 worker 12 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:33:03 worker 14 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:33:03 worker 8 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:33:03 worker 5 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:33:03 worker 13 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:33:03 worker 0 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:33:03 worker 7 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:33:03 worker 9 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:33:03 worker 2 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:33:03 worker 10 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:33:03 worker 3 OperationalError: SSL error: unexpected eof while reading
+
+2026-08-12 10:33:03 progress tx=2561 errors=16 avg_latency=0.711s
+2026-08-12 10:33:04 worker 1 reconnected after 1 retries
+2026-08-12 10:33:04 worker 8 reconnected after 1 retries
+2026-08-12 10:33:04 worker 12 reconnected after 1 retries
+2026-08-12 10:33:04 worker 13 reconnected after 1 retries
+2026-08-12 10:33:04 worker 7 reconnected after 1 retries
+2026-08-12 10:33:05 worker 6 reconnected after 1 retries
+2026-08-12 10:33:05 worker 0 reconnected after 1 retries
+2026-08-12 10:33:05 worker 14 reconnected after 1 retries
+2026-08-12 10:33:05 worker 3 reconnected after 1 retries
+2026-08-12 10:33:05 worker 15 reconnected after 1 retries
+2026-08-12 10:33:05 worker 2 reconnected after 1 retries
+2026-08-12 10:33:05 worker 5 reconnected after 1 retries
+2026-08-12 10:33:05 worker 10 reconnected after 1 retries
+2026-08-12 10:33:05 worker 11 reconnected after 1 retries
+2026-08-12 10:33:05 worker 4 reconnected after 1 retries
+2026-08-12 10:33:05 worker 9 reconnected after 1 retries
+2026-08-12 10:33:06 progress tx=2561 errors=16 avg_latency=0.711s
+2026-08-12 10:33:09 progress tx=2625 errors=16 avg_latency=0.719s
+2026-08-12 10:33:12 progress tx=2689 errors=16 avg_latency=0.719s
+2026-08-12 10:33:15 progress tx=2756 errors=16 avg_latency=0.719s
+2026-08-12 10:33:18 progress tx=2822 errors=16 avg_latency=0.719s
+2026-08-12 10:33:21 progress tx=2890 errors=16 avg_latency=0.719s
+2026-08-12 10:33:24 progress tx=2960 errors=16 avg_latency=0.719s
+2026-08-12 10:33:27 progress tx=3027 errors=16 avg_latency=0.719s
+2026-08-12 10:33:30 progress tx=3096 errors=16 avg_latency=0.718s
+2026-08-12 10:33:33 progress tx=3165 errors=16 avg_latency=0.717s
+2026-08-12 10:33:36 progress tx=3238 errors=16 avg_latency=0.716s
+2026-08-12 10:33:39 progress tx=3308 errors=16 avg_latency=0.716s
+2026-08-12 10:33:42 progress tx=3379 errors=16 avg_latency=0.715s
+2026-08-12 10:33:45 progress tx=3447 errors=16 avg_latency=0.715s
+2026-08-12 10:33:48 progress tx=3513 errors=16 avg_latency=0.715s
+2026-08-12 10:33:51 progress tx=3583 errors=16 avg_latency=0.714s
+2026-08-12 10:33:54 progress tx=3654 errors=16 avg_latency=0.714s
+2026-08-12 10:33:57 progress tx=3723 errors=16 avg_latency=0.713s
+2026-08-12 10:34:00 progress tx=3792 errors=16 avg_latency=0.713s
+2026-08-12 10:34:03 progress tx=3867 errors=16 avg_latency=0.712s
+2026-08-12 10:34:06 progress tx=3933 errors=16 avg_latency=0.712s
+2026-08-12 10:34:09 progress tx=4008 errors=16 avg_latency=0.711s
+2026-08-12 10:34:12 progress tx=4076 errors=16 avg_latency=0.711s
+2026-08-12 10:34:15 progress tx=4145 errors=16 avg_latency=0.710s
+2026-08-12 10:34:18 progress tx=4217 errors=16 avg_latency=0.710s
+2026-08-12 10:34:21 progress tx=4287 errors=16 avg_latency=0.709s
+2026-08-12 10:34:24 progress tx=4357 errors=16 avg_latency=0.709s
+2026-08-12 10:34:27 progress tx=4426 errors=16 avg_latency=0.709s
+2026-08-12 10:34:30 progress tx=4495 errors=16 avg_latency=0.708s
+2026-08-12 10:34:33 progress tx=4566 errors=16 avg_latency=0.708s
+2026-08-12 10:34:36 progress tx=4636 errors=16 avg_latency=0.708s
+2026-08-12 10:34:39 progress tx=4707 errors=16 avg_latency=0.707s
+2026-08-12 10:34:42 progress tx=4779 errors=16 avg_latency=0.707s
+2026-08-12 10:34:45 progress tx=4846 errors=16 avg_latency=0.707s
+2026-08-12 10:34:48 progress tx=4915 errors=16 avg_latency=0.707s
+2026-08-12 10:34:51 progress tx=4981 errors=16 avg_latency=0.707s
+2026-08-12 10:34:54 progress tx=5053 errors=16 avg_latency=0.707s
+2026-08-12 10:34:57 Interrupted, waiting for workers to stop...
+2026-08-12 10:35:27 Workload complete
+2026-08-12 10:35:27 transactions=5828 errors=16
+2026-08-12 10:35:27 average tx latency=0.704s

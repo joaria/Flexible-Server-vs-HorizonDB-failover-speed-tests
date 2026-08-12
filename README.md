@@ -2,9 +2,10 @@
 
 This repository documents and bundles the artifacts used to compare Azure PostgreSQL Flexible Server failover time vs HorizonDB during an active transactional workload.
 
-Test Results (summary)
-- Flexible Server (Azure PostgreSQL Flexible Server): measured outage ~32 seconds during an active transactional workload.
-- HorizonDB: measured outage ~10 seconds in the same workload. See `flexdb_failover_summary.docx` for full logs and methodology.
+Test Results (latest 5-minute benchmark, 16 clients, 3-second progress logging)
+- Azure PostgreSQL Flexible Server: failure began at 10:41:35; last steady progress was 3,870 tx; all 16 workers reconnected by 10:42:01; throughput resumed by 10:42:04. Measured application-level outage: approximately 29 seconds.
+- HorizonDB: failure began at 10:24:49; all 16 workers reconnected by 10:24:52; throughput resumed by 10:24:54. Measured application-level outage: approximately 5 seconds.
+- Conclusion: in the latest test, HorizonDB recovered about 5x faster than the Flexible Server. The Flexible Server required repeated reconnect retries before the workload resumed, while HorizonDB recovered almost immediately after the failover event.
 
 Contents
 - `flexdb_failover_summary.docx` — test results and short conclusion (updated after runs).
@@ -74,21 +75,23 @@ psql -h horizonjfap.bc5cc41d7408.eastus.horizondb.azure.com -U <username> -d hor
 
 Running the transactional workload
 
-Use the `run_workload.py` driver present in this workspace. Example commands used during testing:
+Use the `run_workload.py` driver present in this workspace. Example commands used during the latest comparison runs:
 
 ```bash
-# Flexible server run (10 minutes)
+# Flexible Server run (5 minutes)
 python run_workload.py --host flex.postgres.database.azure.com --port 5432 --user <username> \
-  --password '<Password>' --dbname test_failover --sslmode require --time 600 --clients 16 \
-  --progress 30 --log-file workload_failover_log.txt
+  --password '<Password>' --dbname test_failover --sslmode require --time 300 --clients 16 \
+  --progress 3 --log-file flex_workload_failover_log.txt
 
-# HorizonDB run (10 minutes)
+# HorizonDB run (5 minutes)
 python run_workload.py --host horizonjfap.bc5cc41d7408.eastus.horizondb.azure.com --port 5432 --user <username> \
-  --password '<Password>' --dbname horizon_failover --sslmode allow --time 600 --clients 16 \
-  --progress 30 --log-file horizon_workload_failover_log.txt
+  --password '<Password>' --dbname horizon_failover --sslmode allow --time 300 --clients 16 \
+  --progress 3 --log-file horizon_workload_failover_log.txt
 ```
 
 Notes
+- The workload logs application-level disruption from the last successful progress point to the first resumed progress point after reconnects.
+- The retry loop in the driver is one second (`time.sleep(1)`), so the script records reconnect timing with fine-grained logging when `--progress 3` is used.
 - The `--max-retries` flag controls how the driver treats reconnects (`0` = unlimited). The driver logs `OperationalError` events and reconnect attempts to the `--log-file`.
 - Use the included PowerShell wrappers to run the same commands on Windows more easily.
 
